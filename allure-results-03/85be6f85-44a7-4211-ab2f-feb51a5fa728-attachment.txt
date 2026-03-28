@@ -1,0 +1,24 @@
+[32mINFO    [0m root:test_musafir_site_pom_06.py:24 Inside method test_musafir_site_format_06
+[32mINFO    [0m root:musafir_page01_home_page_format03.py:21 Inside method: click_flights_tab
+[32mINFO    [0m root:musafir_page01_home_page_format03.py:27 Inside method: fill_from_city
+[32mINFO    [0m root:musafir_page01_home_page_format03.py:33 Inside method: fill_to_city
+[32mINFO    [0m root:musafir_page01_home_page_format03.py:51 Inside method: select_no_of_adults
+[32mINFO    [0m root:musafir_page01_home_page_format03.py:58 Inside method: select_no_of_children
+[32mINFO    [0m root:musafir_page01_home_page_format03.py:65 Inside method: select_no_of_infants
+[32mINFO    [0m root:musafir_page01_home_page_format03.py:73 Inside method: click_find_flights
+[32mINFO    [0m root:musafir_page02_book_page_format03.py:22 Inside method: click_book
+[32mINFO    [0m root:musafir_page03_details_page_format03.py:21 Inside method: select_title
+[32mINFO    [0m root:musafir_page03_details_page_format03.py:26 Inside method: fill_first_name
+[32mINFO    [0m root:musafir_page03_details_page_format03.py:31 Inside method: fill_middle_name
+[32mINFO    [0m root:musafir_page03_details_page_format03.py:36 Inside method: fill_last_name
+[32mINFO    [0m root:musafir_page03_details_page_format03.py:41 Inside method: enter_email_id
+[32mINFO    [0m root:musafir_page03_details_page_format03.py:46 Inside method: enter_phone_num
+[32mINFO    [0m root:musafir_page03_details_page_format03.py:51 Inside method: click_continue_button
+[32mINFO    [0m root:musafir_page05_seat_page_format03.py:23 Clicking skip button for seat selection
+[32mINFO    [0m root:musafir_page04_payment_page_format03.py:22 Switching to payment iframe
+[32mINFO    [0m root:musafir_page04_payment_page_format03.py:27 Inside method: fill_card_num
+[32mINFO    [0m root:musafir_page04_payment_page_format03.py:32 Inside method: fill_name_on_card
+[32mINFO    [0m root:musafir_page04_payment_page_format03.py:37 Inside method: fill_month
+[32mINFO    [0m root:musafir_page04_payment_page_format03.py:42 Inside method: fill_year
+[32mINFO    [0m root:musafir_page04_payment_page_format03.py:47 Inside method: fill_security_code
+[32mINFO    [0m root:musafir_page04_payment_page_format03.py:52 Inside method: payment_button

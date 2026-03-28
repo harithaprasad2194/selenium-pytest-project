@@ -1,0 +1,6 @@
+selenium
+pytest
+pandas
+openpyxl
+allure-pytest
+pytest-env

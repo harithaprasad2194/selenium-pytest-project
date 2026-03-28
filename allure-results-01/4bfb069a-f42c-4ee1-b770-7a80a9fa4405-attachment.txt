@@ -1,0 +1,10 @@
+[32mINFO    [0m root:test_musafir_site_pom_02.py:16 Inside method test_musafir_site_format_02
+[32mINFO    [0m root:musafir_page01_home_page_format02.py:30 Inside method: click_flights_tab
+[32mINFO    [0m root:musafir_page01_home_page_format02.py:35 Inside method: fill_from_city
+[32mINFO    [0m root:musafir_page01_home_page_format02.py:40 Inside method: fill_to_city
+[32mINFO    [0m root:musafir_page01_home_page_format02.py:45 Inside method: enter_start_date
+[32mINFO    [0m root:musafir_page01_home_page_format02.py:52 Inside method: enter_end_date
+[32mINFO    [0m root:musafir_page01_home_page_format02.py:59 Inside method: select_no_of_adults
+[32mINFO    [0m root:musafir_page01_home_page_format02.py:65 Inside method: select_no_of_children
+[32mINFO    [0m root:musafir_page01_home_page_format02.py:71 Inside method: select_no_of_infants
+[32mINFO    [0m root:musafir_page01_home_page_format02.py:77 Inside method: click_find_flights

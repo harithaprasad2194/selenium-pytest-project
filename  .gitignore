@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+.idea/
+.pytest_cache/
+reports
+allure-results-01/
+allure-results-02/
+allure-results-03/
+aut_framework_info.md

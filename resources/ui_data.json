@@ -1,0 +1,15 @@
+{
+  "home_page_title": "Book Flight,Hotels,Holiday Packages&Visa Application-Musafir",
+  "book_page_title": "Flights from %s to %s and return - Musafir",
+  "payment_methods": [
+    "Credit card",
+    "Debit card",
+    "Netbanking",
+    "EMI",
+    "Cash card",
+    "Wallet"
+  ],
+  "details_page_title" :"Review your round trip from %s to %s - Musafir",
+  "payment_page_title" :"Review your round trip from %s to %s - Musafir",
+  "book_page_header" : "%s - %s"
+}
